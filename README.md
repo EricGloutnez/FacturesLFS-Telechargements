@@ -4,12 +4,12 @@ App Windows d'approbation des factures des entrepreneurs de Bonneville. Ce dép�
 
 ## Télécharger
 
-Va dans [Releases](../../releases/latest) et télécharge `FacturesLFS-win-x64.zip`.
+Va dans [Releases](../../releases/latest) et télécharge `Approbation-win-x64.zip` (`FacturesLFS-win-x64.zip` jusqu'à la version 1.1.1, l'ancien nom de l'app).
 
 ## Installer
 
 1. Décompresse le .zip où tu veux. Il n'y a pas besoin d'installer .NET.
-2. Double-clique `FacturesLFS.exe`. Windows SmartScreen peut avertir que l'app n'est pas signée : clique « Informations complémentaires », puis « Exécuter quand même ».
+2. Double-clique `Approbation.exe` (`FacturesLFS.exe` jusqu'à la version 1.1.1). Windows SmartScreen peut avertir que l'app n'est pas signée : clique « Informations complémentaires », puis « Exécuter quand même ».
 3. Prérequis : le runtime Microsoft Edge WebView2, déjà présent dans Windows 11.
 
 ## Deux façons de travailler
@@ -19,4 +19,4 @@ Va dans [Releases](../../releases/latest) et télécharge `FacturesLFS-win-x64.z
   - la première fois, l'administrateur choisit son mot de passe ;
   - il donne ensuite les mots de passe temporaires dans **Paramètres → Rôles**.
 
-Les réglages restent sur le poste (`%LOCALAPPDATA%\FacturesLFS`), et le secret y est chiffré par Windows. Le paquet ne contient aucune donnée ni aucun secret.
+Les réglages restent sur le poste (`%LOCALAPPDATA%\Approbation` ; l'ancien dossier `%LOCALAPPDATA%\FacturesLFS` y est déplacé au premier démarrage), et le secret y est chiffré par Windows. Le paquet ne contient aucune donnée ni aucun secret.
